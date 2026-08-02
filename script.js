@@ -69,33 +69,17 @@ button.addEventListener("click", () => {
         <p style="font-size:20px;line-height:2;color:#2b5876;">
 
         Close your eyes for 10 seconds...
-
         <br>
-
         Imagine I'm standing in front of you.
-
         <br>
-
         Holding each other like yesterday evening...
-
         <br>
-
         And giving you the biggest hug. 🫂
-
         <br>
-
         Distance is temporary,
-
-        but my love for you isn't.
-
+        but my love for you isn't.❤️
         <br>
-
-        ❤️
-
-        <br>
-
         See you tomorrow...
-
         Day 4 is waiting. 🌸
         <br>
         THANK YOU SO MUCH FOR YESTERDAY EVENING..
