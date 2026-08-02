@@ -479,3 +479,26 @@ h1{
 
     margin-bottom:25px;
 }
+/* FORCE FIX FOR OVERFLOW & SCROLL */
+html, body {
+    height: auto !important;
+    min-height: 100vh !important;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+}
+
+body {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    padding: 40px 10px !important; /* নিচে অতিরিক্ত জায়গা তৈরি করবে */
+}
+
+.card {
+    max-height: none !important;
+    height: auto !important;
+    overflow: visible !important;
+    margin-top: auto !important;
+    margin-bottom: auto !important;
+}
