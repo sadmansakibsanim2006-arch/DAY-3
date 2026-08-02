@@ -7,9 +7,10 @@
 body{
     font-family:'Poppins',sans-serif;
     height:100vh;
-    overflow:hidden;
+    overflow:auto;
     display:flex;
     justify-content:center;
+    padding: 20px 0;
     align-items:center;
     background:linear-gradient(180deg,#87CEFA,#BFEFFF,#EAF8FF);
 }
@@ -139,7 +140,7 @@ body{
     width:420px;
     max-width:90%;
 
-    padding:50px 35px;
+    padding:30px 25px;
     border-radius:30px;
 
     background:rgba(255,255,255,.28);
