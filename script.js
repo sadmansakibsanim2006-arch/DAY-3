@@ -64,7 +64,7 @@ button.addEventListener("click", () => {
         <p class="day">☁️ DAY 3 COMPLETE</p>
 
         <h1>Virtual Hug 🤍</h1>
-        <img src="hug.png" alt="Hug">
+        <img src="hug.png" class="hug-image" alt="Hug">
 
         <p style="font-size:20px;line-height:2;color:#2b5876;">
 
